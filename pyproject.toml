@@ -25,7 +25,7 @@ dependencies = [
 
 [project.optional-dependencies]
 # heavy; optional because we made it lazy
-nlp = ["transformers>=4.40,<5"]
+nlp = ["transformers>=4.40,<6"]
 dev = [
   "pytest>=8.0",
   "pytest-cov>=5.0",
